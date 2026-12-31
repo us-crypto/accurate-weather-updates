@@ -1,0 +1,26 @@
+name: Weather data
+on:
+  schedule: [{ cron: "23 */3 * * *" }]
+  workflow_dispatch:
+  push: { branches: [main], paths: ["tools/**", ".github/workflows/weather.yml"] }
+permissions: { contents: write }
+concurrency: weather-data
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet eccodes numpy h5py
+      - name: Get the last data
+        run: git clone --quiet --depth 1 --branch data "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" out 2>/dev/null && rm -rf out/.git || mkdir -p out
+      - run: python tools/gfs.py out
+      - run: python tools/air.py out
+        continue-on-error: true
+      - name: Save, without keeping old data
+        run: |
+          cd out && git init -q -b data && git add -A
+          git -c user.name=weather -c user.email=weather@users.noreply.github.com commit -q -m "Weather data"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" data
