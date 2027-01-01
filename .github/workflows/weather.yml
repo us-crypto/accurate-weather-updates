@@ -19,6 +19,8 @@ jobs:
       - run: python tools/gfs.py out
       - run: python tools/air.py out
         continue-on-error: true
+      - run: python tools/far.py out
+        continue-on-error: true
       - name: Save, without keeping old data
         run: |
           cd out && git init -q -b data && git add -A
