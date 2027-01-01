@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
-  "versionCode": 10002,
+  "version": "1.0.3",
+  "versionCode": 10003,
   "apk": "https://raw.githubusercontent.com/us-crypto/accurate-weather-updates/main/accurate-weather.apk",
-  "size": 5827300,
-  "sha256": "6fad512e7a3aa513e2f7f3d3373103a9b2984d292a438e2fe345f5643a490027",
-  "notes": "Search no longer crashes, clean air after rain and snow, your area under the city name, 30 days",
-  "notesFa": "جستجو دیگه برنامه رو نمی‌بنده، هوای پاک بعد از بارون و برف، اسم محدوده‌ات زیر اسم شهر، ۳۰ روز آینده"
+  "size": 5827296,
+  "sha256": "8577edfb06f0568b54231c4aefd98b988d1c063967caec66e0c65c65f28247c7",
+  "notes": "Honest air everywhere in the world, our own weather server, privacy policy",
+  "notesFa": "هوای تنفس درست برای همه‌ی دنیا، سرور هواشناسی خودمون، حریم خصوصی"
 }
