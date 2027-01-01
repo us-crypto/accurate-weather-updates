@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "versionCode": 10001,
+  "version": "1.0.2",
+  "versionCode": 10002,
   "apk": "https://raw.githubusercontent.com/us-crypto/accurate-weather-updates/main/accurate-weather.apk",
-  "size": 5789381,
-  "sha256": "1cf09d71e11c586c850bac43a1a38adaff49524a5f4996bf5952875cab127fc9",
-  "notes": "Moving sky, favourite cities, 14 days, weather for your exact area, better air after rain",
-  "notesFa": "آسمون متحرک، شهرهای محبوب، ۱۴ روز آینده، هوای دقیق محدوده‌ی خودت، آلودگی درست‌تر بعد از بارون"
+  "size": 5827300,
+  "sha256": "6fad512e7a3aa513e2f7f3d3373103a9b2984d292a438e2fe345f5643a490027",
+  "notes": "Search no longer crashes, clean air after rain and snow, your area under the city name, 30 days",
+  "notesFa": "جستجو دیگه برنامه رو نمی‌بنده، هوای پاک بعد از بارون و برف، اسم محدوده‌ات زیر اسم شهر، ۳۰ روز آینده"
 }
